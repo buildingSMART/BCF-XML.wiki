@@ -1,6 +1,8 @@
 This is a non-complete list of applications that support BCF in their workflows.
 Please contact one of the [repository members](https://github.com/BuildingSMART/BCF-XML/network/members) if you want to include your application here.
 
+_This list is maintained by the vendors of the applications themselves._
+
 |Name|BCF XML|BCF API|Description|
 |----|-------|-------|-----------|
 |[Aconex BIM Management](https://www.aconex.com/bim-management)|Yes|Yes|Aconex provides a true Common Data Environment (CDE) to simplify BIM management. Connecting teams, models and project data reduces errors and helps organizations comply with BIM standards like BS/PAS1192, NATSPEC and NBIMS-US.|
