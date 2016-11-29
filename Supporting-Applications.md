@@ -14,9 +14,25 @@ _This list is maintained by the vendors of the applications themselves._
 <tr>
 <th>Name</th>
 <th colspan=3>BCF XML</th>
+<th colspan=2>BCF API Client</th>
+<th colspan=2>BCF API Server</th>
+</tr>
+<tr>
+<th>&nbsp;</th>
+<th>1.0</th>
+<th>2.0</th>
+<th>2.1</th>
+<th>1.0</th>
+<th>2.1</th>
+<th>1.0</th>
+<th>2.1</th>
 </tr>
 <tr>
 <td>Name</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
 <td>Yes</td>
 <td>No</td>
 <td>Yes</td>
