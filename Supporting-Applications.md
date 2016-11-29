@@ -7,7 +7,7 @@ _This list is maintained by the vendors of the applications themselves._
 |----|-------|-------|-----------|
 |[Aconex BIM Management](https://www.aconex.com/bim-management)|Yes|Yes|Aconex provides a true Common Data Environment (CDE) to simplify BIM management. Connecting teams, models and project data reduces errors and helps organizations comply with BIM standards like BS/PAS1192, NATSPEC and NBIMS-US.|
 |[BIM--it](https://bim--it.net) by [iabi](http://iabi.eu)|Yes|Yes||
-|[BIMcollab](https://www.bimcollab.com) by [KUBUS](https://www.kubusinfo.nl)|Yes|No|BIMcollab is an issue collaboration platform, built for the widely accepted BCF (Building Collaboration Format) open standard. These BCF files contain all relevant information enabling communication between different software tools, including viewpoints and components involved. BIMcollab simplifies the process that comes with issue management, and offers a structured way of storing, sharing and managing the BCF files and the issues they contain.|
+|[BIMcollab](https://www.bimcollab.com) by [KUBUS](http://www.kubusinfo.nl)|Yes|No|BIMcollab is an issue collaboration platform, built for the widely accepted BCF (Building Collaboration Format) open standard. These BCF files contain all relevant information enabling communication between different software tools, including viewpoints and components involved. BIMcollab simplifies the process that comes with issue management, and offers a structured way of storing, sharing and managing the BCF files and the issues they contain.|
 |[bimsync](https://www.bimsync.com) by [Catenda](http://catenda.no)|Yes|Yes|bimsync® makes it easy to collaborate between all stakeholders in construction projects with an easy to use interface, powerful visualisations, issue management and secure digital data management. Projects becomes easier to run - you reduce risk, increase value and build better together. bimsync® by Catenda is the next generation cloud based platform where construction information comes alive.|
 
 <table>
@@ -48,7 +48,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
-<td><a href='https://www.bimcollab.com'>BIMcollab</a> by <a href='https://www.kubusinfo.nl'>KUBUS</a></td>
+<td><a href='https://www.bimcollab.com'>BIMcollab</a> by <a href='http://www.kubusinfo.nl'>KUBUS</a></td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
