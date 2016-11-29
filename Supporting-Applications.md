@@ -12,9 +12,13 @@ _This list is maintained by the vendors of the applications themselves._
 
 <table>
 <tr>
-<td>Test</td>
+<th>Name</th>
+<th colspan=3>BCF XML</th>
 </tr>
-<th>
-<td>Test</td>
-</th>
+<tr>
+<td>Name</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
 </table>
