@@ -10,4 +10,8 @@ _This list is maintained by the vendors of the applications themselves._
 |[BIMcollab](https://www.bimcollab.com) by [KUBUS](https://www.kubusinfo.nl)|Yes|No|BIMcollab is an issue collaboration platform, built for the widely accepted BCF (Building Collaboration Format) open standard. These BCF files contain all relevant information enabling communication between different software tools, including viewpoints and components involved. BIMcollab simplifies the process that comes with issue management, and offers a structured way of storing, sharing and managing the BCF files and the issues they contain.|
 |[bimsync](https://www.bimsync.com) by [Catenda](http://catenda.no)|Yes|Yes|bimsync® makes it easy to collaborate between all stakeholders in construction projects with an easy to use interface, powerful visualisations, issue management and secure digital data management. Projects becomes easier to run - you reduce risk, increase value and build better together. bimsync® by Catenda is the next generation cloud based platform where construction information comes alive.|
 
-
+<table>
+<tr>
+<td>Test</td>
+</tr>
+</table>
