@@ -38,7 +38,37 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
-<td>Name</td>
+<td><a href='https://bim--it.net'>BIM--it</a> by <a href='http://iabi.eu'>iabi</a></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+<tr>
+<td><a href='https://www.bimcollab.com'>BIMcollab</a> by <a href='https://www.kubusinfo.nl'>KUBUS</a></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+<tr>
+<td><a href='https://www.bimsync.com'>bimsync</a> by <a href='http://catenda.no'>Catenda</a></td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+<tr>
+<td>&lt;Name&gt;</td>
 <td>?</td>
 <td>?</td>
 <td>?</td>
