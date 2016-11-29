@@ -14,4 +14,7 @@ _This list is maintained by the vendors of the applications themselves._
 <tr>
 <td>Test</td>
 </tr>
+<th>
+<td>Test</td>
+</th>
 </table>
