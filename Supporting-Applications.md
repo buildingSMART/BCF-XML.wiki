@@ -24,7 +24,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td><a href='https://www.aconex.com/bim-management'>Aconex BIM Management</a></td>
 <td>Yes</td>
 <td>Yes</td>
-<td>?</td>
+<td>Planned</td>
 <td>?</td>
 <td>?</td>
 <td>Yes</td>
