@@ -57,8 +57,7 @@ _This list is maintained by the vendors of the applications themselves._
 </tr>
 <tr>
 <td><a href='https://www.bimsync.com'>bimsync</a></td>
-<td><td><a href='https://www.bimsync.com'>bimsync</a> by <a href='http://catenda.no'>Catenda</a></td>
-<a href='http://catenda.no'>Catenda</a></td>
+<td><a href='http://catenda.no'>Catenda</a></td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
