@@ -41,7 +41,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
-<td><a href='https://www.bimcollab.com'>BIMcollab</a> by <a href='http://www.kubusinfo.nl'>KUBUS</a></td>
+<td><a href='https://www.bimcollab.com'>BIMcollab</a> by <a href='http://www.bimcollab.com/about-kubus'>KUBUS</a></td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
