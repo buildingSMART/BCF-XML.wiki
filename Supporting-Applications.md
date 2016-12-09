@@ -5,7 +5,8 @@ _This list is maintained by the vendors of the applications themselves._
 
 <table>
 <tr>
-<th>Name</th>
+<th>Supplier</th>
+<th>Product</th>
 <th colspan=3>BCF XML</th>
 <th colspan=2>BCF API Client</th>
 <th colspan=2>BCF API Server</th>
