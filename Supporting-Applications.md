@@ -5,13 +5,14 @@ _This list is maintained by the vendors of the applications themselves._
 
 <table>
 <tr>
-<th>Supplier</th>
 <th>Product</th>
+<th>Supplier</th>
 <th colspan=3>BCF XML</th>
 <th colspan=2>BCF API Client</th>
 <th colspan=2>BCF API Server</th>
 </tr>
 <tr>
+<th>&nbsp;</th>
 <th>&nbsp;</th>
 <th>1.0</th>
 <th>2.0</th>
@@ -22,7 +23,8 @@ _This list is maintained by the vendors of the applications themselves._
 <th>2.1</th>
 </tr>
 <tr>
-<td><a href='https://www.aconex.com/bim-management'>Aconex BIM Management</a></td>
+<td><a href='https://www.aconex.com/bim-management'>BIM Management</a></td>
+<td><a href='https://www.aconex.com/bim-management'>Aconex</a></td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
@@ -32,7 +34,8 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
-<td><a href='https://bim--it.net'>BIM--it</a> by <a href='http://iabi.eu'>iabi</a></td>
+<td><a href='https://bim--it.net'>BIM--it</a></td>
+<td><a href='http://iabi.eu'>iabi</a></td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
@@ -42,7 +45,8 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
-<td><a href='https://www.bimcollab.com'>BIMcollab</a> by <a href='http://www.bimcollab.com/about-kubus'>KUBUS</a></td>
+<td><a href='https://www.bimcollab.com'>BIMcollab</a></td>
+<td><a href='http://www.bimcollab.com/about-kubus'>KUBUS</a></td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
@@ -52,7 +56,9 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
-<td><a href='https://www.bimsync.com'>bimsync</a> by <a href='http://catenda.no'>Catenda</a></td>
+<td><a href='https://www.bimsync.com'>bimsync</a></td>
+<td><td><a href='https://www.bimsync.com'>bimsync</a> by <a href='http://catenda.no'>Catenda</a></td>
+<a href='http://catenda.no'>Catenda</a></td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
