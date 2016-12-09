@@ -67,7 +67,8 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
-<td>&lt;Name&gt;</td>
+<td>&lt;Product&gt;</td>
+<td>&lt;Supplier&gt;</td>
 <td>?</td>
 <td>?</td>
 <td>?</td>
