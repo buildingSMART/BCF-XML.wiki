@@ -67,6 +67,17 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 </tr>
 <tr>
+<td><a href="https://www.allplan.com/bimplus.html">bim+</a></td>
+<td><a href="https://www.allplan.com">Allplan</a></td>
+<td>Yes</td>
+<td>Yes</td>
+<td>pending</td>
+<td>pending</td>
+<td>planned</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<!--<tr>
 <td>&lt;Product&gt;</td>
 <td>&lt;Supplier&gt;</td>
 <td>?</td>
@@ -76,5 +87,5 @@ _This list is maintained by the vendors of the applications themselves._
 <td>?</td>
 <td>?</td>
 <td>?</td>
-</tr>
+</tr>-->
 </table>
