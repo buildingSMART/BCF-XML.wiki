@@ -77,6 +77,16 @@ _This list is maintained by the vendors of the applications themselves._
 <td>No</td>
 <td>No</td>
 </tr>
+<td><a href="https://www.solibri.com/products/solibri-model-checker/">Solibri Model Checker</a></td>
+<td><a href="https://www.solibri.com/">Solibri</a></td>
+<td>Yes</td>
+<td>Yes</td>
+<td>planned</td>
+<td>planned</td>
+<td>planned</td>
+<td>No</td>
+<td>planned</td>
+</tr>
 <!--<tr>
 <td>&lt;Product&gt;</td>
 <td>&lt;Supplier&gt;</td>
