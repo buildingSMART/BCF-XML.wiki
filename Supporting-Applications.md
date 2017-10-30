@@ -60,11 +60,11 @@ _This list is maintained by the vendors of the applications themselves._
 <td><a href='http://catenda.no'>Catenda</a></td>
 <td>Yes</td>
 <td>Yes</td>
-<td>Planned</td>
-<td>?</td>
-<td>?</td>
+<td>Pending</td>
+<td>Yes (a)</td>
+<td>Pending</td>
 <td>Yes</td>
-<td>Planned</td>
+<td>Pending</td>
 </tr>
 <tr>
 <td><a href="https://www.allplan.com/bimplus.html">bim+</a></td>
@@ -99,3 +99,5 @@ _This list is maintained by the vendors of the applications themselves._
 <td>?</td>
 </tr>-->
 </table>
+
+a) Available as part or standalone component from NTI tools : http://www.ntitools.dk/en/
