@@ -64,7 +64,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Yes (a)</td>
 <td>Pending</td>
 <td>Yes</td>
-<td>Pending</td>
+<td>Yes</td>
 </tr>
 <tr>
 <td><a href="https://www.allplan.com/bimplus.html">bim+</a></td>
