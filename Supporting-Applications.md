@@ -100,4 +100,4 @@ _This list is maintained by the vendors of the applications themselves._
 </tr>-->
 </table>
 
-a) Available as part or standalone component from NTI tools : http://www.ntitools.dk/en/
+a) Available as part of, or standalone component from NTI tools : http://www.ntitools.dk/en/
