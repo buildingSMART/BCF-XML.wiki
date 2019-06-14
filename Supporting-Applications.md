@@ -90,9 +90,9 @@ _This list is maintained by the vendors of the applications themselves._
 <tr>
 <td><a href="https://www.thinkproject.com/en/solutions/bim-management-collaboration-software/">think project! BIM</a></td>
 <td><a href="https://www.thinkproject.com">think project!</a></td>
-<td>Planned</td>
-<td>Planned</td>
-<td>Planned</td>
+<td></td>
+<td></td>
+<td></td>
 <td>No</td>
 <td>No</td>
 <td>No</td>
