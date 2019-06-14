@@ -71,9 +71,9 @@ _This list is maintained by the vendors of the applications themselves._
 <td><a href="https://www.allplan.com">Allplan</a></td>
 <td>Yes</td>
 <td>Yes</td>
-<td>pending</td>
-<td>pending</td>
-<td>planned</td>
+<td>Pending</td>
+<td>Pending</td>
+<td>Planned</td>
 <td>No</td>
 <td>No</td>
 </tr>
@@ -81,11 +81,22 @@ _This list is maintained by the vendors of the applications themselves._
 <td><a href="https://www.solibri.com/">Solibri</a></td>
 <td>Yes</td>
 <td>Yes</td>
-<td>planned</td>
-<td>planned</td>
-<td>planned</td>
+<td>Planned</td>
+<td>Planned</td>
+<td>Planned</td>
 <td>No</td>
-<td>planned</td>
+<td>Planned</td>
+</tr>
+<tr>
+<td><a href="https://www.thinkproject.com/en/solutions/bim-management-collaboration-software/">think project! BIM</a></td>
+<td><a href="https://www.thinkproject.com">think project!</a></td>
+<td>Planned</td>
+<td>Planned</td>
+<td>Planned</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
 </tr>
 <!--<tr>
 <td>&lt;Product&gt;</td>
