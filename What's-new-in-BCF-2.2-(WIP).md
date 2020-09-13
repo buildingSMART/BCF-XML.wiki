@@ -3,7 +3,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 ```
 # General
 
-1. Improved BCF Test Cases
+1. Improved BCF Test Cases [#185](https://github.com/buildingSMART/BCF-XML/pull/185)
 2. Clarify path separator is forward slash `/` [#180](https://github.com/buildingSMART/BCF-XML/issues/180)
 3. Mandate lowercase GUIDs in XML and filenames [#190](https://github.com/buildingSMART/BCF-XML/issues/190)
 4. Clarify Bitmap height [#194](https://github.com/buildingSMART/BCF-XML/issues/194)
