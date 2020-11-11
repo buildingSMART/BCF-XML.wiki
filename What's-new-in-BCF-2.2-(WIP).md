@@ -17,10 +17,10 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 
 # Viewpoints
 
-1. Clarify handling of decomposed objects [#167](https://github.com/buildingSMART/BCF-XML/issues/167)
-2. Align `ViewSetuphHints` with BCF-API #174](https://github.com/buildingSMART/BCF-XML/issues/174)
-3. Remove default snapshot and viewpoint filename convention [#179](https://github.com/buildingSMART/BCF-XML/issues/179)
-4. Guide pixel resolution for snapshots [#186](https://github.com/buildingSMART/BCF-XML/issues/186)
+1. Enhance and clarify the [camera definition](https://github.com/buildingSMART/BCF-XML/tree/release_2_2/Documentation#camera)
+2. Clarify handling of decomposed objects [#167](https://github.com/buildingSMART/BCF-XML/issues/167)
+3. Align `ViewSetuphHints` with BCF-API #174](https://github.com/buildingSMART/BCF-XML/issues/174)
+4. Remove default snapshot and viewpoint filename convention [#179](https://github.com/buildingSMART/BCF-XML/issues/179)
 5. Clarify ClippingPlane Direction [#193](https://github.com/buildingSMART/BCF-XML/issues/193)
 
 # Comments
@@ -31,13 +31,13 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 
 1. Mandatory reference GUID [#158](https://github.com/buildingSMART/BCF-XML/issues/158)
 
+# Documents
 
+1. Added `documents.xml` to better manage document exchange 
+2. Clarified that document files should be stored under a `/Documents`  folder at the root of the BCF file
 
 # Under Discussion or deferred to BCF 3.x
 1. Additional Properties [#161](https://github.com/buildingSMART/BCF-XML/issues/161)
 2. Topic markers (pins) [#86](https://github.com/buildingSMART/BCF-XML/issues/86)
 3. Component data for non-geometric authoring tools [#99](https://github.com/buildingSMART/BCF-XML/issues/99)
 4. Normalize Camera Direction [#178](https://github.com/buildingSMART/BCF-XML/issues/178)
-5. Add Aspect Ratio Information to resolve ambiguity in Field of View [#175](https://github.com/buildingSMART/BCF-XML/issues/175)
-6. Clarify ViewWorldToScale definition [#191](https://github.com/buildingSMART/BCF-XML/issues/191)
-7. Support for non-IFC models [#182](https://github.com/buildingSMART/BCF-XML/issues/182)
