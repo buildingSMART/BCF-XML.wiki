@@ -9,11 +9,16 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 4. Clarify Bitmap height [#194](https://github.com/buildingSMART/BCF-XML/issues/194)
 5. UTC as Default Timezone [#197](https://github.com/buildingSMART/BCF-XML/issues/197)
 6. Fix bugs in XML Schema Definitions [#183](https://github.com/buildingSMART/BCF-XML/issues/183), [#187](https://github.com/buildingSMART/BCF-XML/issues/187), [#188](https://github.com/buildingSMART/BCF-XML/issues/188), [#189](https://github.com/buildingSMART/BCF-XML/issues/189), [#195](https://github.com/buildingSMART/BCF-XML/issues/195), [#198](https://github.com/buildingSMART/BCF-XML/issues/198)
+7. Remove the `DetailedVersion` element in `bcf.version`
+8. Change extensions to use an XML instance instead of being an XSD that redines `markup.xsd` for easier handling in client applications
+9. Move commonly used types in XSD schemas to shared files for reusability
+10. Refactor and cleanup existing schemas to provide a better and more consistent developer experience
 
 # Topics
 
 1. `server_id` on export
-1. Deprecate `index`
+2. Deprecate `index`
+3. Clarify that `TopicType` and `TopicStatus` are required [#303](https://github.com/buildingSMART/BCF-XML/pull/303)
 
 # Viewpoints
 
