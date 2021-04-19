@@ -4,15 +4,18 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 # General
 
 1. Improved BCF Test Cases [#185](https://github.com/buildingSMART/BCF-XML/pull/185)
-2. Clarify path separator is forward slash `/` [#180](https://github.com/buildingSMART/BCF-XML/issues/180)
-3. Mandate lowercase GUIDs in XML and filenames [#190](https://github.com/buildingSMART/BCF-XML/issues/190)
-4. Clarify Bitmap height [#194](https://github.com/buildingSMART/BCF-XML/issues/194)
-5. UTC as Default Timezone [#197](https://github.com/buildingSMART/BCF-XML/issues/197)
-6. Fix bugs in XML Schema Definitions [#183](https://github.com/buildingSMART/BCF-XML/issues/183), [#187](https://github.com/buildingSMART/BCF-XML/issues/187), [#188](https://github.com/buildingSMART/BCF-XML/issues/188), [#189](https://github.com/buildingSMART/BCF-XML/issues/189), [#195](https://github.com/buildingSMART/BCF-XML/issues/195), [#198](https://github.com/buildingSMART/BCF-XML/issues/198)
-7. Remove the `DetailedVersion` element in `bcf.version`
-8. Change extensions to use an XML instance instead of being an XSD that redines `markup.xsd` for easier handling in client applications
-9. Move commonly used types in XSD schemas to shared files for reusability
-10. Refactor and cleanup existing schemas to provide a better and more consistent developer experience
+2. Integrated an automatic checking tool to validate BCF test cases: https://github.com/CBenghi/bcf-tool
+3. Clarify path separator is forward slash `/` [#180](https://github.com/buildingSMART/BCF-XML/issues/180)
+4. Mandate lowercase GUIDs in XML and filenames [#190](https://github.com/buildingSMART/BCF-XML/issues/190)
+5. Clarify Bitmap height [#194](https://github.com/buildingSMART/BCF-XML/issues/194)
+6. UTC as Default Timezone [#197](https://github.com/buildingSMART/BCF-XML/issues/197)
+7. Fix bugs in XML Schema Definitions [#183](https://github.com/buildingSMART/BCF-XML/issues/183), [#187](https://github.com/buildingSMART/BCF-XML/issues/187), [#188](https://github.com/buildingSMART/BCF-XML/issues/188), [#189](https://github.com/buildingSMART/BCF-XML/issues/189), [#195](https://github.com/buildingSMART/BCF-XML/issues/195), [#198](https://github.com/buildingSMART/BCF-XML/issues/198)
+8. Remove the `DetailedVersion` element in `bcf.version`
+9. Change extensions to use an XML instance instead of being an XSD that redines `markup.xsd` for easier handling in client applications
+10. Move commonly used types in XSD schemas to shared files for reusability
+11. Refactor and cleanup existing schemas to provide a better and more consistent developer experience
+12. Allow empty lists to be omitted from XML files
+13. Clarify that required elements must have a value and may not use empty strings
 
 # Topics
 
@@ -27,6 +30,11 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 3. Align `ViewSetuphHints` with BCF-API #174](https://github.com/buildingSMART/BCF-XML/issues/174)
 4. Remove default snapshot and viewpoint filename convention [#179](https://github.com/buildingSMART/BCF-XML/issues/179)
 5. Clarify ClippingPlane Direction [#193](https://github.com/buildingSMART/BCF-XML/issues/193)
+6. Mark `IfcGuid` in components as optional in the schema
+7. Mark `Color` in components as required for components in the `Coloring` parent element
+8. Specify bitmap formats as lowercase for both BCF XML and BCF API
+9. Clarify usage of visibility rules with additional examples and more documentation
+10. Specified maximum dimensions to be used for images to reduce BCF file sizes
 
 # Comments
 
@@ -38,7 +46,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 
 # Documents
 
-1. Added `documents.xml` to better manage document exchange 
+1. Added `documents.xml` to better manage document exchange
 2. Clarified that document files should be stored under a `/Documents`  folder at the root of the BCF file
 
 # Under Discussion or deferred to BCF 3.x
