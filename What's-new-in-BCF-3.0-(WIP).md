@@ -11,11 +11,12 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 6. UTC as Default Timezone [#197](https://github.com/buildingSMART/BCF-XML/issues/197)
 7. Fix bugs in XML Schema Definitions [#183](https://github.com/buildingSMART/BCF-XML/issues/183), [#187](https://github.com/buildingSMART/BCF-XML/issues/187), [#188](https://github.com/buildingSMART/BCF-XML/issues/188), [#189](https://github.com/buildingSMART/BCF-XML/issues/189), [#195](https://github.com/buildingSMART/BCF-XML/issues/195), [#198](https://github.com/buildingSMART/BCF-XML/issues/198)
 8. Remove the `DetailedVersion` element in `bcf.version`
-9. Change extensions to use an XML instance instead of being an XSD that redines `markup.xsd` for easier handling in client applications
+9. Change extensions to use an XML instance instead of being an XSD that redefines `markup.xsd` for easier handling in client applications
 10. Move commonly used types in XSD schemas to shared files for reusability
 11. Refactor and cleanup existing schemas to provide a better and more consistent developer experience
 12. Allow empty lists to be omitted from XML files
 13. Clarify that required elements must have a value and may not use empty strings
+14. To better convey that only a single project is supported in BCF 3.0 per BCF XML file, the `ExtensionSchema` from `project.bcfp` was removed and the `Project` itself is now wrapped in an element called `ProjectInfo`
 
 # Topics
 
