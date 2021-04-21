@@ -25,7 +25,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 
 # Viewpoints
 
-1. Enhance and clarify the [camera definition](https://github.com/buildingSMART/BCF-XML/tree/release_2_2/Documentation#camera)
+1. Enhance and clarify the [camera definition](https://github.com/buildingSMART/BCF-XML/tree/release_3_0/Documentation#camera)
 2. Clarify handling of decomposed objects [#167](https://github.com/buildingSMART/BCF-XML/issues/167)
 3. Align `ViewSetuphHints` with BCF-API #174](https://github.com/buildingSMART/BCF-XML/issues/174)
 4. Remove default snapshot and viewpoint filename convention [#179](https://github.com/buildingSMART/BCF-XML/issues/179)
@@ -35,6 +35,8 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 8. Specify bitmap formats as lowercase for both BCF XML and BCF API
 9. Clarify usage of visibility rules with additional examples and more documentation
 10. Specified maximum dimensions to be used for images to reduce BCF file sizes
+11. Update the schema to make it clear that either a `PerspectiveCamera` or `OrthogonalCamera` has to be provided, never both
+12. The valid range for camera `FieldOfView` was increased to `0 - 180` degrees, from previously `45 - 60` degrees
 
 # Comments
 
