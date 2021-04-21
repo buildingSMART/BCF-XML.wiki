@@ -11,7 +11,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 6. UTC as Default Timezone [#197](https://github.com/buildingSMART/BCF-XML/issues/197)
 7. Fix bugs in XML Schema Definitions [#183](https://github.com/buildingSMART/BCF-XML/issues/183), [#187](https://github.com/buildingSMART/BCF-XML/issues/187), [#188](https://github.com/buildingSMART/BCF-XML/issues/188), [#189](https://github.com/buildingSMART/BCF-XML/issues/189), [#195](https://github.com/buildingSMART/BCF-XML/issues/195), [#198](https://github.com/buildingSMART/BCF-XML/issues/198)
 8. Remove the `DetailedVersion` element in `bcf.version`
-9. Change extensions to use an XML instance instead of being an XSD that redefines `markup.xsd` for easier handling in client applications
+9. Change extensions to use an XML instance instead of being an XSD that redefines `markup.xsd` for easier handling in client applications. This means that types in the markup that were previously defined in the extensions are now simple strings, their validity has to be enforced at the application level in accordance with the `extensions.xml`
 10. Move commonly used types in XSD schemas to shared files for reusability
 11. Refactor and cleanup existing schemas to provide a better and more consistent developer experience
 12. Allow empty lists to be omitted from XML files
@@ -20,8 +20,8 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 
 # Topics
 
-1. `server_id` on export
-2. Deprecate `index`
+1. Added the `server_assigned_id` (API) / `ServerAssignedId` (XML) [#329](https://github.com/buildingSMART/BCF-API/tree/release_3_0#329-topic-identifiers)
+2. Deprecated `index`
 3. Clarify that `TopicType` and `TopicStatus` are required [#303](https://github.com/buildingSMART/BCF-XML/pull/303)
 
 # Viewpoints
@@ -46,6 +46,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 # Document References
 
 1. Mandatory reference GUID [#158](https://github.com/buildingSMART/BCF-XML/issues/158)
+2. `DocumentReferences` were refactored to use a dedicated type in the XSD schemas and to be wrapped in a list container
 
 # Documents
 
