@@ -17,6 +17,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 12. Allow empty lists to be omitted from XML files
 13. Clarify that required elements must have a value and may not use empty strings
 14. To better convey that only a single project is supported in BCF 3.0 per BCF XML file, the `ExtensionSchema` from `project.bcfp` was removed and the `Project` itself is now wrapped in an element called `ProjectInfo`
+15. Clarify how IFC files are mapped to `File` elements with more detailed documentation
 
 # Topics
 
@@ -34,7 +35,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 6. Mark `IfcGuid` in components as optional in the schema
 7. Mark `Color` in components as required for components in the `Coloring` parent element
 8. Specify bitmap formats as lowercase for both BCF XML and BCF API
-9. Clarify usage of visibility rules with additional examples and more documentation
+9. Clarify usage of visibility rules with [additional examples](https://github.com/buildingSMART/BCF-XML/blob/release_3_0/Documentation/VisibleComponentsUseCases.md) and more documentation
 10. Specified maximum dimensions to be used for images to reduce BCF file sizes
 11. Update the schema to make it clear that either a `PerspectiveCamera` or `OrthogonalCamera` has to be provided, never both
 12. The valid range for camera `FieldOfView` was increased to `0 - 180` degrees, from previously `45 - 60` degrees
