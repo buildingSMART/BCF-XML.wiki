@@ -18,6 +18,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 13. Clarify that required elements must have a value and may not use empty strings
 14. To better convey that only a single project is supported in BCF 3.0 per BCF XML file, the `ExtensionSchema` from `project.bcfp` was removed and the `Project` itself is now wrapped in an element called `ProjectInfo`
 15. Clarify how IFC files are mapped to `File` elements with more detailed documentation
+16. Clarify that additional document properties in the Xml files should be ignored when deserializing the file and not produce errors. [Readme](https://github.com/buildingSMART/BCF-XML/tree/release_3_0/Documentation#additional-document-properties)
 
 # Topics
 
@@ -44,6 +45,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 14. Extend documentation for the `Coloring` part of components
 15. Added `AspectRatio` for the camera definitions to ensure reliable restoration of viewpoints on devices with varying screen dimensions
 16. Clarify that `FieldOfView` and `ViewToWorldScale` is vertical
+17. Added _Implementation Notes_ for working with cameras, also when dealing with older versions of BCF, with code examples
 
 # Comments
 
