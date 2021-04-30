@@ -24,6 +24,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 1. Added the `server_assigned_id` (API) / `ServerAssignedId` (XML) [#329](https://github.com/buildingSMART/BCF-API/tree/release_3_0#329-topic-identifiers)
 2. Deprecated `index`
 3. Clarify that `TopicType` and `TopicStatus` are required [#303](https://github.com/buildingSMART/BCF-XML/pull/303)
+4. Clarify that `GUID` is required for topics
 
 # Viewpoints
 
@@ -42,7 +43,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 
 # Comments
 
-1. Comment text should not be empty [#196](https://github.com/buildingSMART/BCF-XML/issues/196)
+1. When no viewpoint is referenced in a comment, the text must not be empty [#196](https://github.com/buildingSMART/BCF-XML/issues/196)
 
 # Document References
 
