@@ -33,13 +33,15 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 3. Align `ViewSetuphHints` with BCF-API #174](https://github.com/buildingSMART/BCF-XML/issues/174)
 4. Remove default snapshot and viewpoint filename convention [#179](https://github.com/buildingSMART/BCF-XML/issues/179)
 5. Clarify ClippingPlane Direction [#193](https://github.com/buildingSMART/BCF-XML/issues/193)
-6. Mark `IfcGuid` in components as optional in the schema
+6. Mark `IfcGuid` in components as optional in the schema if alternatively the `AuthoringToolId` is provided
 7. Mark `Color` in components as required for components in the `Coloring` parent element
 8. Specify bitmap formats as lowercase for both BCF XML and BCF API
 9. Clarify usage of visibility rules with [additional examples](https://github.com/buildingSMART/BCF-XML/blob/release_3_0/Documentation/VisibleComponentsUseCases.md) and more documentation
 10. Specified maximum dimensions to be used for images to reduce BCF file sizes
 11. Update the schema to make it clear that either a `PerspectiveCamera` or `OrthogonalCamera` has to be provided, never both
 12. The valid range for camera `FieldOfView` was increased to `0 - 180` degrees, from previously `45 - 60` degrees
+13. Allow both `png` and `jpeg` (new) image formats for viewpoint snapshots 
+14. Extend documentation for the `Coloring` part of components
 
 # Comments
 
