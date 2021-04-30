@@ -36,7 +36,7 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 6. Mark `IfcGuid` in components as optional in the schema if alternatively the `AuthoringToolId` is provided
 7. Mark `Color` in components as required for components in the `Coloring` parent element
 8. Specify bitmap formats as lowercase for both BCF XML and BCF API
-9. Clarify usage of visibility rules with [additional examples](https://github.com/buildingSMART/BCF-XML/blob/release_3_0/Documentation/VisibleComponentsUseCases.md) and more documentation
+9. Clarify usage of visibility rules with [additional examples](https://github.com/buildingSMART/BCF-XML/tree/release_3_0/Documentation#visibility) and more documentation
 10. Specified maximum dimensions to be used for images to reduce BCF file sizes
 11. Update the schema to make it clear that either a `PerspectiveCamera` or `OrthogonalCamera` has to be provided, never both
 12. The valid range for camera `FieldOfView` was increased to `0 - 180` degrees, from previously `45 - 60` degrees
