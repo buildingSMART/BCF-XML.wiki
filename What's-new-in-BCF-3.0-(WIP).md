@@ -42,6 +42,8 @@ A list of changes to be discussed and finalised in the November 2020 virtual hac
 12. The valid range for camera `FieldOfView` was increased to `0 - 180` degrees, from previously `45 - 60` degrees
 13. Allow both `png` and `jpeg` (new) image formats for viewpoint snapshots 
 14. Extend documentation for the `Coloring` part of components
+15. Added `AspectRatio` for the camera definitions to ensure reliable restoration of viewpoints on devices with varying screen dimensions
+16. Clarify that `FieldOfView` and `ViewToWorldScale` is vertical
 
 # Comments
 
