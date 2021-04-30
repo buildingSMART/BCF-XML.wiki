@@ -1,7 +1,3 @@
-```
-A list of changes to be discussed and finalised in the November 2020 virtual hackathon. 
-```
-
 # New Concepts and Semantic Changes
 
 One of the major changes in the BCF API for version 3.0 is that features common to all open APIs have been moved into the [OpenCDE Foundation API](https://github.com/buildingSMART/opencde-foundation-API). This means that the OpenCDE Foundation API is a mandatory building block for the implementation of the BCF API.
