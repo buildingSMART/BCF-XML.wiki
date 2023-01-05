@@ -61,7 +61,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Yes</td>
 <td>Yes</td>
 <td>Pending</td>
-<td>Yes (a)</td>
+<td>Yes</td>
 <td>Pending</td>
 <td>Yes</td>
 <td>Yes</td>
@@ -110,5 +110,3 @@ _This list is maintained by the vendors of the applications themselves._
 <td>?</td>
 </tr>-->
 </table>
-
-a) Available as part of, or standalone component from NTI tools : http://www.ntitools.dk/en/
