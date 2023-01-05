@@ -31,6 +31,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 <td>?</td>
 <td>?</td>
+<td>?</td>
 <td>Yes</td>
 <td>Planned</td>
 </tr>
@@ -42,6 +43,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Planned</td>
 <td>?</td>
 <td>?</td>
+<td>?</td>
 <td>Yes</td>
 <td>Planned</td>
 </tr>
@@ -51,6 +53,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
+<td>?</td>
 <td>-</td>
 <td>-</td>
 <td>No</td>
@@ -62,6 +65,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Yes</td>
 <td>Yes</td>
 <td>Pending</td>
+<td>?</td>
 <td>Yes</td>
 <td>Pending</td>
 <td>Yes</td>
@@ -73,6 +77,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Yes</td>
 <td>Yes</td>
 <td>Pending</td>
+<td>?</td>
 <td>Pending</td>
 <td>Planned</td>
 <td>No</td>
@@ -83,6 +88,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Yes</td>
 <td>Yes</td>
 <td>Planned</td>
+<td>?</td>
 <td>Planned</td>
 <td>Planned</td>
 <td>No</td>
@@ -94,6 +100,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>Import</td>
 <td>Import</td>
 <td>Import</td>
+<td>?</td>
 <td>No</td>
 <td>No</td>
 <td>No</td>
