@@ -83,6 +83,17 @@ _This list is maintained by the vendors of the applications themselves._
 <td>No</td>
 <td>No</td>
 </tr>
+<td><a href="https://www.nti.biz/produkter/nti-produkter/nti-tools-revit-release/">NTI TOOLS Revit</a></td>
+<td><a href="https://nti.biz">NTI</a></td>
+<td>Import</td>
+<td>Import</td>
+<td>Yes</td>
+<td>Planned</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
 <td><a href="https://www.solibri.com/products/solibri-model-checker/">Solibri Model Checker</a></td>
 <td><a href="https://www.solibri.com/">Solibri</a></td>
 <td>Yes</td>
