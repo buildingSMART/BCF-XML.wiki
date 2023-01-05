@@ -94,6 +94,7 @@ _This list is maintained by the vendors of the applications themselves._
 <td>No</td>
 <td>No</td>
 </tr>
+<tr>
 <td><a href="https://www.solibri.com/products/solibri-model-checker/">Solibri Model Checker</a></td>
 <td><a href="https://www.solibri.com/">Solibri</a></td>
 <td>Yes</td>
